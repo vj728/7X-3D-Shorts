@@ -1,0 +1,4 @@
+interface:
+  display_name: "7X 3D Shorts"
+  short_description: "Write, cast and render vertical 3D explainers"
+  default_prompt: "Use $7x-3d-shorts to pitch ten original 3D Short ideas and let me choose."

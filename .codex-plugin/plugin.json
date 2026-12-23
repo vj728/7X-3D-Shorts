@@ -1,0 +1,25 @@
+{
+  "name": "7x-3d-shorts",
+  "version": "1.0.1",
+  "description": "Develop original vertical 3D explainers, choose the cast and render to a recorded voiceover.",
+  "author": {
+    "name": "7X"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "7X 3D Shorts",
+    "shortDescription": "Direct and render narrated 3D explainers",
+    "longDescription": "Develop original 3D Shorts, choose a cast and prepare voiceover-timed scenes. Render MP4s where compatible 3D tools are available.",
+    "developerName": "7X",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "brandColor": "#1262CF",
+    "defaultPrompt": [
+      "Pitch ten original 3D Shorts ideas and let me choose.",
+      "Turn my script into a 3D Short. Show me cast options first.",
+      "Use my voiceover and approved cast to render my Short."
+    ]
+  }
+}

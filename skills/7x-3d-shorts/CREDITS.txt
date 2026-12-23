@@ -1,0 +1,19 @@
+7X 3D Shorts / Example project resources
+
+Three.js r170 modules, GLTFLoader and BufferGeometryUtils
+https://github.com/mrdoob/three.js/tree/r170
+MIT license included in assets/raft/lib/LICENSE under the plugin skill.
+
+Grab3D / Man in T-Shirt and Jeans, rigged GLB (sailor.glb)
+https://grab3d.com/models/characters/man-in-t-shirt/
+CC0 1.0
+
+Poly Haven / sky panorama and three texture maps
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/bark_brown_02
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/a/aerial_beach_01
+https://polyhaven.com/license
+CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+
+Keep the Three.js license with any redistributed copies of its modules. Check separate terms for any additional assets used in your own episodes.
